@@ -42,18 +42,25 @@ The answer matters because deploying an underperforming page could silently cost
 
 ### Total Conversion Rate Across Pages
 ![Total CR across Pages](Across_pages.png)
+
 *The new page and old page show nearly identical total conversions (17,498 vs. 17,739), with the old page holding a slight lead.*
+<br>
 
 ### Country-Wise Conversion Comparison
 ![Country wise pages CR](country_wise.png)
+
 *The US dominates total conversions. In every major market, the old page either matches or outperforms the new page.*
+<br>
 
 ### Report Sheet Overview
 ![Report Sheet](report_sheet.png)
+
 *Full Excel report sheet showing pivot tables, charts, and z-test results side by side.*
+<br>
 
 ### Z-Test: Two Sample for Means
 ![Z-Test Results](Z_test.png)
+
 *The z-score of -0.047 and p-value of 0.963 confirm no statistically significant difference between the two pages.*
 
 <br>
